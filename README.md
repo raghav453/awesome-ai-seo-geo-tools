@@ -80,6 +80,7 @@ Tools that help websites create or validate `llms.txt` files for AI-readable web
 - [MultiLipi LLMS.txt Generator](https://multilipi.com/tools/llms-generator) - Free llms.txt generator for creating AI-readable website files for LLM and GEO visibility.
 - [LLMrefs LLMS.txt Generator](https://llmrefs.com/tools/llms-txt-generator) - Tool for generating llms.txt files for AI models and LLM discovery.
 - [Siftly Free GEO & AI SEO Tools](https://siftly.ai/free-tools) - Free tools for GEO and AI SEO workflows, including llms.txt generation.
+- [Craft Score](https://rowanhexen.com/store/craft.html) - Free 0-100 audit of a public site across semantics, alt text, metadata, page weight, content and machine-readability (robots.txt, sitemap.xml, llms.txt). Open rubric, free JSON API, MIT-licensed scanner.
 
 ---
 
