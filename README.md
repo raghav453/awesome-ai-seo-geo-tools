@@ -187,6 +187,7 @@ Tools for tracking how brands, websites, or content appear across search and AI-
 - [Google Analytics](https://analytics.google.com/) - Web analytics platform for tracking website traffic and user behavior.
 - [Plausible Analytics](https://plausible.io/) - Privacy-friendly web analytics platform.
 - [Fathom Analytics](https://usefathom.com/) - Privacy-focused web analytics platform.
+- [AICitationTracker](https://aicitetracker.com/) - Free tool to check whether a brand is cited in ChatGPT, Perplexity, and Google AI Overviews, with source attribution and an llms.txt generator.
 
 ---
 
