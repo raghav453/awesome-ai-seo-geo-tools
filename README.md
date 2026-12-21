@@ -110,6 +110,7 @@ Tools that help content become easier for AI answer engines to understand, summa
 - [Exploding Topics](https://explodingtopics.com/) - Trend discovery tool for identifying emerging topics before they become competitive.
 
 ---
+- [SupaSEO MCP](https://github.com/Learnmore-smart/supaseo-mcp) - Open-source MIT MCP server with 4 free local GEO/SEO audit tools (16 AI crawler robots.txt & llms.txt checks, XML sitemap health, raw SSR Meta/JSON-LD/structure) and optional SupaSEO Cloud 12-engine AI citation tracking.
 
 ## AI Content Optimization Tools
 
