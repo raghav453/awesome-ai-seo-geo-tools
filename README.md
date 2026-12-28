@@ -64,7 +64,7 @@ The goal is to keep this list practical, neutral, and useful.
 
 Tools that help websites improve visibility across traditional search engines, AI search engines, and answer engines.
 
-- [MultiLipi](https://multilipi.com/) - Multilingual SEO and GEO platform for website translation, hreflang, schema, llms.txt, and AI search visibility workflows ([10+ free tools](https://multilipi.com/tools)).
+- [MultiLipi](https://multilipi.com/) - Multilingual SEO and GEO platform for website translation, hreflang, schema, llms.txt, and AI search visibility workflows ([10+ free tools](https://multilipi.com/tools), [ChatGPT Plugin](https://chatgpt.com/plugins/plugin_asdk_app_6ac4b6e830e48191b46a79073430c55c), [Claude Plugin](https://claude.ai/customize/plugins/id/be78e4b5-8172-4158-a035-3cebf2e6d7ff%40anthropic-plugin-directory)).
 - [Semrush](https://www.semrush.com/) - SEO and digital marketing platform for keyword research, site audits, competitor research, content workflows, and visibility tracking.
 - [Ahrefs](https://ahrefs.com/) - SEO platform for backlink analysis, keyword research, technical SEO audits, rank tracking, and content research.
 - [Surfer SEO](https://surferseo.com/) - Content optimization platform for planning, writing, and improving SEO-focused content.
@@ -194,6 +194,7 @@ Tools, directories, and open-source references for making websites discoverable 
 - [WebMCPly Free WebMCP Tools](https://webmcply.com/tools) - 15 free browser-based utilities for WebMCP schema validation, readiness checks, compatibility audits, `llms.txt` generation, and crawler access checks.
 - [WebMCPly MCP Directory](https://webmcply.com/mcp-directory) - Public searchable directory of MCP servers and integrations.
 - [GoogleChromeLabs/webmcp-tools](https://github.com/GoogleChromeLabs/webmcp-tools) - Developer utilities, demos, and evaluation tooling supporting the experimental WebMCP API.
+- [agent-web-readiness](https://github.com/raghav453/agent-web-readiness) - Zero-dependency MIT CLI and GitHub Action for `hreflang`, `canonical`, `robots.txt`, `llms.txt`, JSON-LD, and static WebMCP checks.
 - [webmcp-developer-resources](https://github.com/raghav453/webmcp-developer-resources) - MIT-licensed WebMCP references, MCP vs WebMCP comparisons, browser setup notes, and runnable examples.
 - [webmcp-doctor](https://github.com/NHTanvir/webmcp-doctor) - Zero-dependency MIT linter and migration checker for stale or invalid WebMCP API patterns.
 
