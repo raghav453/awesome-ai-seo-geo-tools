@@ -161,6 +161,7 @@ Tools for checking hreflang implementation, language targeting, and internationa
 Tools for checking website health, metadata, crawlability, indexability, performance, and on-page SEO issues.
 
 - [Mydentify AI Crawler Access Checker](https://mydentify.com/tools/ai-crawler-access-checker) - Check whether documented AI crawler user agents can reach a website and review the robots.txt and page-level rules that affect access.
+- [Staila AI Crawler Checker](https://staila.app/ai-crawler-checker?utm_source=github-raghav453&utm_medium=github&utm_campaign=staila) - Free check of whether robots.txt, a firewall or a noindex tag keeps GPTBot, ClaudeBot, PerplexityBot and five other AI agents out; no sign-up.
 - [MultiLipi AI SEO Analyzer](https://multilipi.com/tools/seo-analyzer) - Free SEO audit tool for checking metadata, H1 tags, alt text, canonical tags, broken links, and on-page SEO issues.
 - [Google Search Console](https://search.google.com/search-console/about) - Search performance and indexing tool from Google.
 - [Bing Webmaster Tools](https://www.bing.com/webmasters/about) - Search performance, indexing, and site diagnostic platform from Bing.
@@ -215,6 +216,7 @@ Tools for tracking how brands, websites, or content appear across search and AI-
 - [Am I the Answer](https://amitheanswer.com/) - Checks whether ChatGPT, Perplexity, Google AI Overviews and Claude name a local business for the questions its customers ask, and shows which competitors are recommended instead.
 - [Famed](https://tryfamed.com) - Shows local businesses how often ChatGPT, Gemini, Google AI Overviews, Perplexity, Claude, and Grok recommend them, with a free AI visibility check.
 - [AutoGrow OS](https://autogrowos.com/) - Track brand visibility in AI answers and identify cited sources (free during beta).
+- [Staila AI Visibility Checker](https://staila.app/ai-visibility-checker?utm_source=github-raghav453&utm_medium=github&utm_campaign=staila) - Free check that asks ChatGPT, Gemini and Claude five buyer questions and shows whether they name a brand and who they name instead; asks for a work email.
 
 ---
 
