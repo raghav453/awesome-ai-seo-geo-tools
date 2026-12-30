@@ -217,6 +217,7 @@ Tools for tracking how brands, websites, or content appear across search and AI-
 - [Am I the Answer](https://amitheanswer.com/) - Checks whether ChatGPT, Perplexity, Google AI Overviews and Claude name a local business for the questions its customers ask, and shows which competitors are recommended instead.
 - [Famed](https://tryfamed.com) - Shows local businesses how often ChatGPT, Gemini, Google AI Overviews, Perplexity, Claude, and Grok recommend them, with a free AI visibility check.
 - [AutoGrow OS](https://autogrowos.com/) - Track brand visibility in AI answers and identify cited sources (free during beta).
+- [Tokino free AI visibility scan](https://tokino.ai/free-scan) - Checks whether ChatGPT and other AI assistants name a US local business and which competitors they name instead, with no account or card.
 
 ---
 
