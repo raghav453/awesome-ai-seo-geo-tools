@@ -86,6 +86,7 @@ Tools that help websites create or validate `llms.txt` files for AI-readable web
 - [Good for Bots llms.txt Checker](https://goodforbots.com/tools/llms-txt-checker) - Free checker that fetches a site's llms.txt and reports whether it is present, valid and well formed.
 - [AEO Radar llms.txt Generator](https://zl1.top/llms-txt-generator) - Free client-side llms.txt generator with live preview; runs in the browser, no signup, nothing uploaded.
 - [Craft Score](https://rowanhexen.com/store/craft.html) - Free 0-100 audit of a public site across semantics, alt text, metadata, page weight, content and machine-readability (robots.txt, sitemap.xml, llms.txt). Open rubric, free JSON API, MIT-licensed scanner.
+- [Honegrade llms.txt Validator](https://honegrade.smallscalestudios.workers.dev/tools/llms-txt-validator) - Check an llms.txt file for its title, summary, sections, and links, or generate a clean llms.txt.
 
 ---
 
