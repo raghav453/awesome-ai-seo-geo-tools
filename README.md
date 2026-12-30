@@ -72,6 +72,7 @@ Tools that help websites improve visibility across traditional search engines, A
 - [Clearscope](https://www.clearscope.io/) - Content optimization tool for improving search-focused content relevance and quality.
 - [Frase](https://www.frase.io/) - AI content and SEO workflow tool for research, briefs, outlines, and optimization.
 - [NotFair](https://github.com/nowork-studio/NotFair) - Open-source Claude Code skills for SEO and GEO, connecting to live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP.
+- [CorpusIQ](https://www.corpusiq.io/) - Hosted MCP server that connects Search Console, Google Analytics and 40+ business systems to AI assistants for read-only, source-cited SEO performance audits.
 
 ---
 
