@@ -220,6 +220,7 @@ Tools for tracking how brands, websites, or content appear across search and AI-
 - [AutoGrow OS](https://autogrowos.com/) - Track brand visibility in AI answers and identify cited sources (free during beta).
 - [Tokino free AI visibility scan](https://tokino.ai/free-scan) - Checks whether ChatGPT and other AI assistants name a US local business and which competitors they name instead, with no account or card.
 - [Staila AI Visibility Checker](https://staila.app/ai-visibility-checker) - Free check that asks ChatGPT, Gemini and Claude five buyer questions and shows whether they name a brand and who they name instead; asks for a work email.
+- [Google AI Overview Scraper (Apify)](https://apify.com/johnvc/google-ai-overview-api) - Returns Google's AI Overview for a query, with the sources it cites, as JSON over an API or MCP.
 
 ---
 
