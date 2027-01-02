@@ -130,6 +130,7 @@ Tools for improving content structure, relevance, readability, and search perfor
 - [MarketMuse](https://www.marketmuse.com/) - Content planning and optimization platform for topic authority.
 - [Grammarly](https://www.grammarly.com/) - Writing assistant for grammar, clarity, tone, and readability.
 - [Hemingway Editor](https://hemingwayapp.com/) - Writing tool for improving readability and sentence clarity.
+- [CiteGuild](https://citeguild.com/) - Finds relevant articles across sitemap-indexed sites for writing agents via MCP or REST API, and suggests links for published articles within and across sites; free hosted membership by waitlist, MIT-licensed code.
 
 ---
 
