@@ -164,6 +164,7 @@ Tools for checking website health, metadata, crawlability, indexability, perform
 
 - [Mydentify AI Crawler Access Checker](https://mydentify.com/tools/ai-crawler-access-checker) - Check whether documented AI crawler user agents can reach a website and review the robots.txt and page-level rules that affect access.
 - [Staila AI Crawler Checker](https://staila.app/ai-crawler-checker) - Free check of whether robots.txt, a firewall or a noindex tag keeps GPTBot, ClaudeBot, PerplexityBot and five other AI agents out; no sign-up.
+- [Advisors AI Check](https://github.com/manmohm/advisorsai-check) - Open-source CLI and local MCP tool for checking crawler rules, Product or Service JSON-LD, canonical markup, and sitemap structure on a public URL.
 - [MultiLipi AI SEO Analyzer](https://multilipi.com/tools/seo-analyzer) - Free SEO audit tool for checking metadata, H1 tags, alt text, canonical tags, broken links, and on-page SEO issues.
 - [Google Search Console](https://search.google.com/search-console/about) - Search performance and indexing tool from Google.
 - [Bing Webmaster Tools](https://www.bing.com/webmasters/about) - Search performance, indexing, and site diagnostic platform from Bing.
